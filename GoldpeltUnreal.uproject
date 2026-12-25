@@ -1,0 +1,10 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.7",
+	"Category": "Games",
+	"Description": "Goldpelt of the Wildwood, rebuilt in Unreal Engine",
+	"Modules": [
+		{ "Name": "GoldpeltUnreal", "Type": "Runtime", "LoadingPhase": "Default" }
+	],
+	"TargetPlatforms": [ "Windows" ]
+}
